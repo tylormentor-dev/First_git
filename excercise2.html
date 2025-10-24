@@ -1,0 +1,50 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lists: Pets & Provinces</title>
+  <style>
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, "Helvetica Neue", Arial; line-height: 1.5; padding: 2rem; background:#e8d5e5; color:#111; }
+    .card { background: #f8d9f2; border-radius: 30px; padding: 2.25rem 2.20rem; box-shadow: 0 10px 18px rgba(160, 206, 234, 0.06); max-width:900px; margin: 0 auto; }
+    h1 { font-size: 1.25rem; margin: 4 0 1rem 0; }
+    ol { padding-left: 0rem; }
+    li > .title { font-weight: 1.25; margin-bottom: 0.5rem; }
+    ul { margin: 0 0 1rem 1.25rem; }
+    .note { font-size: 0.9rem; color: #b9258d; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Replicated lists</h1>
+
+    <!-- Ordered list starts at 2 to match the user's numbering -->
+    <ol start="2">
+      <li>
+        <div class="title">Commonly kept house pets</div>
+        <ul aria-label="Commonly kept house pets">
+          <li>Cats</li>
+          <li>Dogs</li>
+          <li>Birds</li>
+          <li>Fish</li>
+        </ul>
+      </li>
+
+      <li>
+        <div class="title">List of the five highest population dense South African provinces</div>
+        <ul aria-label="Five highest population dense South African provinces">
+          <li>Gauteng</li>
+          <li>KwaZulu-Natal</li>
+          <li>Mpumalanga</li>
+          <li>Western Cape</li>
+          <li>Limpopo</li>
+        </ul>
+      </li>
+    </ol>
+
+    <p class="note">Copy this file into an <code>.html</code> file and open it in your browser to view.</p>
+  </main>
+</body>
+</html>
+
